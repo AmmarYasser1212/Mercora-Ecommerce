@@ -1,0 +1,15 @@
+E:\Mercora_Project\Mercora\Mercora.Application\bin\Debug\net9.0\Mercora.Application.deps.json
+E:\Mercora_Project\Mercora\Mercora.Application\bin\Debug\net9.0\Mercora.Application.dll
+E:\Mercora_Project\Mercora\Mercora.Application\bin\Debug\net9.0\Mercora.Application.pdb
+E:\Mercora_Project\Mercora\Mercora.Application\bin\Debug\net9.0\Mercora.Domain.dll
+E:\Mercora_Project\Mercora\Mercora.Application\bin\Debug\net9.0\Mercora.Domain.pdb
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.csproj.AssemblyReference.cache
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.AssemblyInfoInputs.cache
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.AssemblyInfo.cs
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.csproj.CoreCompileInputs.cache
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora..32703A7C.Up2Date
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.dll
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\refint\Mercora.Application.dll
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\Mercora.Application.pdb
+E:\Mercora_Project\Mercora\Mercora.Application\obj\Debug\net9.0\ref\Mercora.Application.dll
